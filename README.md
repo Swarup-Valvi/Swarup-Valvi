@@ -1,6 +1,6 @@
 # Hi, I'm Swarup Valvi 👋
 
-**Aspiring Data Engineer** · Final-year B.Tech IT, KJ Somaiya School of Engineering (2027)
+**Junior Data Engineer** · Final-year B.Tech IT, KJ Somaiya School of Engineering (2027)
 
 I build data pipelines and the checks that make their output trustworthy: quality gates, dimensional models and analytics tools where the numbers come from SQL. Previously an AI/ML Intern at Fostride.
 
